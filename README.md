@@ -13,10 +13,7 @@ A console-based, menu-driven **Core Java (SE 17)** application for managing empl
 | **Package** | `emspackage` |
 | **IDE** | Eclipse IDE |
 | **Storage** | In-memory fixed array (`Employee[100]`) |
-| **Course** | Java Backend Development with AI |
-| **Batch ID** | `AIT-KPHB-JAVA-23112026` |
-| **Institute** | Achievers IT Hyderabad |
-| **Trainer / Assigned By** | Nagesh Babu R |
+| **Company** | Achievers  Hyderabad |
 | **Date** | 25 December 2026 |
 
 ---
